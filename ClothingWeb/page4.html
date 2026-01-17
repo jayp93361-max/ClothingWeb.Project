@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>SK | Clothes Collections</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="page4.css" />
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="header">
+    <img src="name logo.jpg" class="site-logo border">
+    <span class="brand-name">Shrre-Krishna Collection</span>
+
+    <nav class="nav">
+      <a href="#" class="active">Home</a>
+      <a href="#Men">Men</a>
+      <a href="#Women">Women</a>
+      <a href="#Kids">Kids</a>
+      <a href="#login">Account</a>
+
+    </nav>
+
+    <div class="actions">
+      <input type="text" id="searchInput" placeholder="Search for products, styles..." onkeydown="handleEnter(event)" />
+      <button onclick="searchPage()">
+        <i class="fa-solid fa-magnifying-glass"></i>
+      </button>
+      <div class="wishlist-icon" onclick="toggleWishlist()">
+      </div>
+      <!-- <button>❤️</button> -->
+      <button>🛒</button>
+    </div>
+  </header>
+
+  <!-- HERO BANNER -->
+  <section class="hero" id="hero">
+    <div class="hero-text">
+      <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&display=swap" rel="stylesheet">
+      <h1>END OF SEASON SALE</h1>
+      <p>Up to 75% Off</p>
+      <div class="hero-dots">
+        <span class="dot active" onclick="setBg(0)"></span>
+        <span class="dot" onclick="setBg(1)"></span>
+        <span class="dot" onclick="setBg(2)"></span>
+      </div>
+      <button>Shop Now</button>
+    </div>
+  </section>
+
+  <!-- TRENDING SECTION -->
+  <section class="section" id="Men">
+    <h2 style="margin-bottom: 20px;">Men's Special</h2>
+
+    <div class="cards">
+      <!--First row-->
+      <div class="card" data-id="T-Shirt">
+        <img src="https://m.media-amazon.com/images/I/61WYx598KKL._AC_UL480_FMwebp_QL65_.jpg" />
+        <h3>T-Shirt Collections</h3>
+        <p>Up to 65% off</p>
+      </div>
+
+      <div class="card" data-id="Baggy Jeans">
+        <img src="https://m.media-amazon.com/images/I/71OBVZ-69WL._AC_UL480_FMwebp_QL65_.jpg" />
+        <h3>Baggy Jeans</h3>
+        <p>Up to 70% off</p>
+      </div>
+
+      <div class="card" data-id="shirts">
+        <img src="https://m.media-amazon.com/images/I/51bPanBllGL._AC_UL480_FMwebp_QL65_.jpg" />
+        <h3>Shirts Collections</h3>
+        <p>Flat Discounts</p>
+      </div>
+
+      <div class="card" data-id="Shoes">
+        <img src="https://m.media-amazon.com/images/I/71UNe3yD2wL._SY695_.jpg" />
+        <h3>Shoes Collections</h3>
+        <p>Flat Discounts</p>
+      </div>
+
+      <!-- Second Row -->
+      <div class="card" data-id="Perfume">
+        <img src="https://m.media-amazon.com/images/I/61Qkh1ynjLL._AC_UL480_FMwebp_QL65_.jpg" />
+        <h3>Perfume's</h3>
+        <p>Up to 50% off</p>
+      </div>
+
+      <div class="card" data-id="Jacket">
+        <img src="https://m.media-amazon.com/images/I/71B6sCb+lqL._SY879_.jpg" />
+        <h3>Jacket's</h3>
+        <p>Up to 40% off</p>
+      </div>
+
+      <div class="card" data-id="Watch">
+        <img src="https://m.media-amazon.com/images/I/61dywKQasaL._SX679_.jpg" />
+        <h3>Watche's</h3>
+        <p>Flat Discounts</p>
+      </div>
+
+      <div class="card" data-id="Cap">
+        <img src="https://m.media-amazon.com/images/I/416dQeRNjOL._SX679_.jpg" />
+        <h3>Cap's</h3>
+        <p>Up to 30% off</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="w_section" id="Women">
+    <h2 style="margin-bottom: 20px;">Women's Special</h2>
+
+    <div class="cards" data-id="Dress">
+      <!--First row-->
+      <div class="card">
+        <img src="https://m.media-amazon.com/images/I/71pYT4-uZzL._AC_UL480_FMwebp_QL65_.jpg" />
+        <h3>Dress's Collections</h3>
+        <p>Up to 65% off</p>
+      </div>
+
+      <div class="card" data-id="Kurti">
+        <img src="https://m.media-amazon.com/images/I/517iTlLA1NL._SY879_.jpg" />
+        <h3>Kurti's Collections</h3>
+        <p>Up to 70% off</p>
+      </div>
+
+      <div class="card" data-id="Watch">
+        <img src="https://m.media-amazon.com/images/I/71nupPYGJJL._AC_UL480_FMwebp_QL65_.jpg" />
+        <h3>Watch's Collections</h3>
+        <p>Flat Discounts</p>
+      </div>
+
+      <div class="card" data-id="Heel">
+        <img src="https://m.media-amazon.com/images/I/61xA4E7m-1L._SY695_.jpg" />
+        <h3>Heel's Collections</h3>
+        <p>Flat Discounts</p>
+      </div>
+
+      <!-- Second Row -->
+      <div class="card" data-id="Jewellery">
+        <img src="https://tse1.explicit.bing.net/th/id/OIP.qlSW08pxAyXIT6a-iskZeAHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" />
+        <h3>Jewellery's Collections</h3>
+        <p>Up to 50% off</p>
+      </div>
+
+      <div class="card" data-id="Bag">
+        <img src="https://m.media-amazon.com/images/I/71EmFH+VqyL._AC_UL480_FMwebp_QL65_.jpg" />
+        <h3>Bag's Collections</h3>
+        <p>Up to 40% off</p>
+      </div>
+
+      <div class="card" data-id="Jeans">
+        <img src="https://m.media-amazon.com/images/I/61ixYIWikbL._AC_UL480_FMwebp_QL65_.jpg" />
+        <h3>Jeans Collections</h3>
+        <p>Flat Discounts</p>
+      </div>
+
+      <div class="card" data-id="Formal">
+        <img src="https://m.media-amazon.com/images/I/61tXWe9L-JL._SX679_.jpg" />
+        <h3>Formal Set's</h3>
+        <p>Up to 30% off</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="w_section" id="Kids">
+    <h2 style="margin-bottom: 20px;">Kids Special</h2>
+    <div class="cards">
+      <!--First row-->
+      <div class="card" data-id="Sports SET'S">
+        <img src="https://m.media-amazon.com/images/I/41LfDdAUryL.jpg" />
+        <h3>Sports Set's Collections</h3>
+        <p>Up to 65% off</p>
+      </div>
+
+      <div class="card" data-id="T-Shirt">
+        <img src="https://m.media-amazon.com/images/I/615gx4oi9cL._SY879_.jpg" />
+        <h3>T-shirts Collections</h3>
+        <p>Up to 70% off</p>
+      </div>
+
+      <div class="card" data-id="Jeans">
+        <img src="https://m.media-amazon.com/images/I/61ig-OJbUXL._SY879_.jpg" />
+        <h3>Jeans Collections</h3>
+        <p>Flat Discounts</p>
+      </div>
+
+      <div class="card" data-id="Shoes">
+        <img src="https://m.media-amazon.com/images/I/51CKrO6E66L._SY695_.jpg" />
+        <h3>Shoes Collections</h3>
+        <p>Flat Discounts</p>
+      </div>
+
+      <!-- Second Row -->
+      <div class="card" data-id="caps">
+        <img src="https://m.media-amazon.com/images/I/61DmVfPJw7L._SX679_.jpg" />
+        <h3>Cap's Collections</h3>
+        <p>Up to 50% off</p>
+      </div>
+
+      <div class="card" data-id="Jacket">
+        <img src="https://m.media-amazon.com/images/I/61pp3n+gZVL._SY879_.jpg" />
+        <h3>Jacket's Collections</h3>
+        <p>Up to 40% off</p>
+      </div>
+
+      <div class="card" data-id="Watch">
+        <img src="https://m.media-amazon.com/images/I/51e2cvnXdQL.jpg" />
+        <h3>Watch's Collections</h3>
+        <p>Flat Discounts</p>
+      </div>
+
+      <div class="card" data-id="Bottle">
+        <img src="https://m.media-amazon.com/images/I/71xMw3+zHLL._AC_UL480_FMwebp_QL65_.jpg" />
+        <h3>Bottle's Collections</h3>
+        <p>Up to 30% off</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- BRAND OFFERS -->
+  <section class="section" `>
+    <h2>Extra Offers on Top Brands</h2>
+
+    <div class="brands">
+      <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&display=swap" rel="stylesheet">
+      <div class="brand">PUMA<br><span>Min 30% off</span></div>
+      <div class="brand">H&M<br><span>Up to 50% off</span></div>
+      <div class="brand">U.S.POLO<br><span>Up to 30% off</span></div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>© 2025 Fashion Store. All rights reserved.</p>
+  </footer>
+
+  <!-- LOGIN MODAL -->
+  <div id="login" class="auth-modal">
+    <div class="auth-box">
+      <a href="#" class="close-btn">&times;</a>
+      <h2>Login</h2>
+      <input type="text" placeholder="Username">
+      <input type="password" placeholder="Password">
+      <button>Login</button>
+      <p>Don’t have an account?
+        <a href="#signup">Sign up</a>
+      </p>
+    </div>
+  </div>
+
+  <!-- SIGNUP MODAL -->
+  <div id="signup" class="auth-modal">
+    <div class="auth-box">
+      <a href="#" class="close-btn">&times;</a>
+      <h2>Sign Up</h2>
+      <input type="text" placeholder="Full Name">
+      <input type="email" placeholder="Email">
+      <input type="password" placeholder="Password">
+      <button>Create Account</button>
+      <p>Already have an account?
+        <a href="#login">Login</a>
+      </p>
+    </div>
+  </div>
+
+
+</body>
+
+</html>
